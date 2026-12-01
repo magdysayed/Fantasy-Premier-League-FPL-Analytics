@@ -1,19 +1,19 @@
 first_name,second_name,team,now_cost,selected_by_percent,total_points,element_type,threat,creativity,influence,saves,team_name,player
-David,Raya Martín,1,6.2,42.6,63,1,0.0,0.2,232.2,25,Arsenal,David Raya Martín
+David,Raya Martín,1,6.2,42.8,63,1,0.0,0.2,232.2,25,Arsenal,David Raya Martín
 Kepa,Arrizabalaga Revuelta,1,4.9,0.1,1,1,0.0,0.0,2.8,0,Arsenal,Kepa Arrizabalaga Revuelta
 Illan,Meslier,1,4.9,0.0,0,1,0.0,0.0,0.0,0,Arsenal,Illan Meslier
-Gabriel,dos Santos Magalhães,1,8.1,27.2,68,2,171.0,52.1,303.8,0,Arsenal,Gabriel dos Santos Magalhães
-Jurriën,Timber,1,6.5,1.3,21,2,105.0,106.3,103.2,0,Arsenal,Jurriën Timber
+Gabriel,dos Santos Magalhães,1,8.1,27.3,68,2,171.0,52.1,303.8,0,Arsenal,Gabriel dos Santos Magalhães
+Jurriën,Timber,1,6.5,1.4,21,2,105.0,106.3,103.2,0,Arsenal,Jurriën Timber
 William,Saliba,1,5.9,0.5,0,2,0.0,0.0,0.0,0,Arsenal,William Saliba
 Myles,Lewis-Skelly,1,5.3,0.4,15,3,31.0,82.8,49.2,0,Arsenal,Myles Lewis-Skelly
-Riccardo,Calafiori,1,5.9,47.3,58,2,142.0,127.1,179.8,0,Arsenal,Riccardo Calafiori
+Riccardo,Calafiori,1,5.8,45.7,58,2,142.0,127.1,179.8,0,Arsenal,Riccardo Calafiori
 Piero,Hincapié,1,5.2,0.7,6,2,11.0,14.9,32.8,0,Arsenal,Piero Hincapié
-Benjamin,White,1,5.3,3.6,42,2,43.0,111.7,136.2,0,Arsenal,Benjamin White
-Cristhian,Mosquera,1,5.1,1.1,12,2,0.0,2.0,24.6,0,Arsenal,Cristhian Mosquera
+Benjamin,White,1,5.3,3.5,42,2,43.0,111.7,136.2,0,Arsenal,Benjamin White
+Cristhian,Mosquera,1,5.1,1.0,12,2,0.0,2.0,24.6,0,Arsenal,Cristhian Mosquera
 Bukayo,Saka,1,9.4,4.9,37,3,266.0,181.1,182.2,0,Arsenal,Bukayo Saka
-Declan,Rice,1,7.5,13.0,53,3,73.0,279.4,261.4,0,Arsenal,Declan Rice
+Declan,Rice,1,7.5,12.2,53,3,73.0,279.4,261.4,0,Arsenal,Declan Rice
 Eberechi,Eze,1,6.2,1.0,23,3,70.0,66.2,50.0,0,Arsenal,Eberechi Eze
-Martin,Ødegaard,1,6.7,16.5,56,3,216.0,390.1,237.6,0,Arsenal,Martin Ødegaard
+Martin,Ødegaard,1,6.7,16.0,56,3,216.0,390.1,237.6,0,Arsenal,Martin Ødegaard
 Noni,Madueke,1,6.2,0.9,32,3,204.0,283.8,151.2,0,Arsenal,Noni Madueke
 Mikel,Merino Zazón,1,5.6,0.4,15,3,77.0,29.4,49.0,0,Arsenal,Mikel Merino Zazón
 Gabriel,Martinelli Silva,1,6.3,0.1,0,3,0.0,0.0,0.0,0,Arsenal,Gabriel Martinelli Silva
@@ -22,10 +22,10 @@ Max,Dowman,1,5.2,0.1,3,3,2.0,16.6,2.0,0,Arsenal,Max Dowman
 Ethan,Nwaneri,1,5.4,0.0,0,3,0.0,0.0,0.0,0,Arsenal,Ethan Nwaneri
 Fábio,Ferreira Vieira,1,5.5,0.0,0,3,0.0,0.0,0.0,0,Arsenal,Fábio Ferreira Vieira
 Reiss,Nelson,1,5.5,0.0,0,3,0.0,0.0,0.0,0,Arsenal,Reiss Nelson
-Viktor,Gyökeres,1,7.0,2.9,12,4,49.0,97.2,38.0,0,Arsenal,Viktor Gyökeres
-Kai,Havertz,1,7.4,5.7,48,4,293.0,111.3,191.8,0,Arsenal,Kai Havertz
+Viktor,Gyökeres,1,7.0,2.8,12,4,49.0,97.2,38.0,0,Arsenal,Viktor Gyökeres
+Kai,Havertz,1,7.4,5.8,48,4,293.0,111.3,191.8,0,Arsenal,Kai Havertz
 Gabriel,Fernando de Jesus,1,5.9,0.1,0,4,0.0,0.0,0.0,0,Arsenal,Gabriel Fernando de Jesus
-Ezri,Konsa Ngoyo,1,4.9,25.0,59,2,67.0,32.2,221.6,0,Arsenal,Ezri Konsa Ngoyo
+Ezri,Konsa Ngoyo,1,4.9,24.9,59,2,67.0,32.2,221.6,0,Arsenal,Ezri Konsa Ngoyo
 Bruno,Guimarães Rodriguez Moura,1,6.7,2.0,33,3,63.0,102.0,142.6,0,Arsenal,Bruno Guimarães Rodriguez Moura
 Christos,Tzolis,1,6.1,3.6,24,3,140.0,178.4,84.6,0,Arsenal,Christos Tzolis
 Marco,Bizot,2,4.5,0.1,1,1,0.0,0.0,28.2,3,Aston Villa,Marco Bizot
@@ -35,30 +35,30 @@ Tyrone,Mings,2,4.5,0.4,18,2,23.0,18.1,88.6,0,Aston Villa,Tyrone Mings
 Pau,Torres,2,4.4,0.4,21,2,58.0,29.0,116.8,0,Aston Villa,Pau Torres
 Lamare,Bogarde,2,4.8,0.1,1,3,0.0,0.5,2.2,0,Aston Villa,Lamare Bogarde
 Ian,Maatsen,2,4.4,0.5,19,2,94.0,114.9,111.6,0,Aston Villa,Ian Maatsen
-Victor,Lindelöf,2,4.5,0.7,29,2,42.0,40.1,218.8,0,Aston Villa,Victor Lindelöf
+Victor,Lindelöf,2,4.5,0.6,29,2,42.0,40.1,218.8,0,Aston Villa,Victor Lindelöf
 Andrés,García,2,4.0,1.0,0,2,0.0,0.0,0.0,0,Aston Villa,Andrés García
 Kosta,Nedeljkovic,2,4.0,0.1,0,2,0.0,0.0,0.0,0,Aston Villa,Kosta Nedeljkovic
 Emiliano,Buendía Stati,2,5.8,0.9,30,3,116.0,180.8,100.4,0,Aston Villa,Emiliano Buendía Stati
 Leon,Bailey,2,5.4,0.0,0,3,0.0,0.0,0.0,0,Aston Villa,Leon Bailey
-John,McGinn,2,5.5,4.7,46,3,113.0,374.6,246.8,0,Aston Villa,John McGinn
+John,McGinn,2,5.5,4.5,46,3,113.0,374.6,246.8,0,Aston Villa,John McGinn
 Ross,Barkley,2,4.9,0.2,17,3,68.0,131.7,66.2,0,Aston Villa,Ross Barkley
 Boubacar,Kamara,2,5.0,0.4,40,3,29.0,140.4,192.6,0,Aston Villa,Boubacar Kamara
 Amadou,Onana,2,4.9,0.0,0,3,0.0,0.0,0.0,0,Aston Villa,Amadou Onana
 Samuel,Iling-Junior,2,5.0,0.0,0,3,0.0,0.0,0.0,0,Aston Villa,Samuel Iling-Junior
 Bradley,Burrowes,2,4.3,0.5,0,3,0.0,0.0,0.0,0,Aston Villa,Bradley Burrowes
-George,Hemmings,2,4.3,0.7,10,3,25.0,42.9,25.4,0,Aston Villa,George Hemmings
-Alysson Edward Franco,da Rocha dos Santos,2,4.9,1.0,38,3,148.0,72.4,136.0,0,Aston Villa,Alysson Edward Franco da Rocha dos Santos
-Johan,Manzambi,2,6.2,8.9,50,3,217.0,169.7,224.2,0,Aston Villa,Johan Manzambi
+George,Hemmings,2,4.3,0.6,10,3,25.0,42.9,25.4,0,Aston Villa,George Hemmings
+Alysson Edward Franco,da Rocha dos Santos,2,4.9,1.3,38,3,148.0,72.4,136.0,0,Aston Villa,Alysson Edward Franco da Rocha dos Santos
+Johan,Manzambi,2,6.2,9.1,50,3,217.0,169.7,224.2,0,Aston Villa,Johan Manzambi
 Joao,Gomes,2,5.5,0.1,24,3,17.0,75.6,118.2,0,Aston Villa,Joao Gomes
 Ollie,Watkins,2,7.8,2.2,0,4,0.0,0.0,0.0,0,Aston Villa,Ollie Watkins
 Tammy,Abraham,2,5.5,0.2,4,4,2.0,6.2,3.2,0,Aston Villa,Tammy Abraham
 Alejandro,Garnacho Ferreyra,2,5.6,0.3,4,3,5.0,18.1,5.2,0,Aston Villa,Alejandro Garnacho Ferreyra
-Nicolas,Jackson,2,7.3,36.8,58,4,328.0,170.0,277.8,0,Aston Villa,Nicolas Jackson
+Nicolas,Jackson,2,7.3,36.0,58,4,328.0,170.0,277.8,0,Aston Villa,Nicolas Jackson
 Brian,Madjo,2,5.3,0.1,3,4,0.0,12.3,2.0,0,Aston Villa,Brian Madjo
 Matteo,Ruggeri,2,4.3,0.1,6,2,1.0,25.3,36.4,0,Aston Villa,Matteo Ruggeri
 Zion,Suzuki,2,5.1,4.2,39,1,0.0,0.0,304.2,38,Aston Villa,Zion Suzuki
 Triston,Rowe,2,4.0,0.1,0,2,0.0,0.0,0.0,0,Aston Villa,Triston Rowe
-Luka,Lynch,2,4.5,0.1,0,3,0.0,0.0,0.0,0,Aston Villa,Luka Lynch
+Luka,Lynch,2,4.5,0.0,0,3,0.0,0.0,0.0,0,Aston Villa,Luka Lynch
 Aaron,Wan-Bissaka,2,4.5,0.2,21,2,2.0,58.3,92.8,0,Aston Villa,Aaron Wan-Bissaka
 Leon,Goretzka,2,5.9,0.1,14,3,58.0,23.2,45.4,0,Aston Villa,Leon Goretzka
 Taylor,Harwood-Bellis,2,4.5,0.0,8,2,10.0,26.7,39.0,0,Aston Villa,Taylor Harwood-Bellis
@@ -68,7 +68,7 @@ Modou Kéba,Cissé,2,4.5,0.0,0,2,0.0,0.0,0.0,0,Aston Villa,Modou Kéba Cissé
 Đorđe,Petrović,3,4.5,3.5,38,1,0.0,0.0,175.4,20,Bournemouth,Đorđe Petrović
 Fraser,Forster,3,4.0,3.1,0,1,0.0,0.0,0.0,0,Bournemouth,Fraser Forster
 Will,Dennis,3,4.0,0.1,0,1,0.0,0.0,0.0,0,Bournemouth,Will Dennis
-James,Hill,3,5.7,5.7,60,2,30.0,107.6,330.8,0,Bournemouth,James Hill
+James,Hill,3,5.7,6.1,60,2,30.0,107.6,330.8,0,Bournemouth,James Hill
 Adrien,Truffert,3,5.4,3.5,40,2,51.0,151.1,209.2,0,Bournemouth,Adrien Truffert
 Bafodé,Diakité,3,4.9,0.1,6,2,0.0,1.0,13.2,0,Bournemouth,Bafodé Diakité
 Veljko,Milosavljevic,3,4.9,0.0,0,2,0.0,0.0,0.0,0,Bournemouth,Veljko Milosavljevic
@@ -76,9 +76,9 @@ Adam,Smith,3,4.5,0.2,31,2,15.0,122.1,111.2,0,Bournemouth,Adam Smith
 Julián,Araujo Zúñiga,3,4.4,0.0,0,2,0.0,0.0,0.0,0,Bournemouth,Julián Araujo Zúñiga
 Julio,Soler Barreto,3,4.0,0.2,1,2,0.0,0.0,1.2,0,Bournemouth,Julio Soler Barreto
 Rayan Vitor,Simplício Rocha,3,6.3,2.3,35,3,337.0,152.6,128.4,0,Bournemouth,Rayan Vitor Simplício Rocha
-Marcus,Tavernier,3,6.8,35.4,76,3,315.0,358.5,355.0,0,Bournemouth,Marcus Tavernier
+Marcus,Tavernier,3,6.9,36.5,76,3,315.0,358.5,355.0,0,Bournemouth,Marcus Tavernier
 Alex,Scott,3,5.9,2.1,34,3,82.0,161.0,136.6,0,Bournemouth,Alex Scott
-Justin,Kluivert,3,5.9,1.2,43,3,244.0,166.1,173.0,0,Bournemouth,Justin Kluivert
+Justin,Kluivert,3,5.9,1.1,43,3,244.0,166.1,173.0,0,Bournemouth,Justin Kluivert
 Lewis,Cook,3,4.9,0.1,20,3,8.0,75.2,55.8,0,Bournemouth,Lewis Cook
 Ben,Gannon-Doak,3,4.8,0.0,8,3,26.0,47.4,17.6,0,Bournemouth,Ben Gannon-Doak
 Tyler,Adams,3,5.0,0.3,30,3,17.0,73.1,112.0,0,Bournemouth,Tyler Adams
@@ -87,10 +87,10 @@ Ryan,Christie,3,5.0,0.1,26,3,89.0,119.8,72.2,0,Bournemouth,Ryan Christie
 Alex,Tóth,3,4.9,0.0,2,3,0.0,0.7,3.0,0,Bournemouth,Alex Tóth
 Amine,Adli,3,4.8,0.0,11,3,21.0,12.9,44.4,0,Bournemouth,Amine Adli
 Junior,Kroupi,3,7.3,0.7,7,3,23.0,33.8,31.4,0,Bournemouth,Junior Kroupi
-Francisco Evanilson,de Lima Barbosa,3,6.7,29.5,74,4,341.0,219.7,326.6,0,Bournemouth,Francisco Evanilson de Lima Barbosa
+Francisco Evanilson,de Lima Barbosa,3,6.7,30.4,74,4,341.0,219.7,326.6,0,Bournemouth,Francisco Evanilson de Lima Barbosa
 Enes,Ünal,3,5.5,0.0,0,4,0.0,0.0,0.0,0,Bournemouth,Enes Ünal
 Álvaro,Rodríguez,3,6.0,0.2,7,4,36.0,7.8,12.2,0,Bournemouth,Álvaro Rodríguez
-António João,Pereira de Albuquerque Tavares da Silva,3,5.1,4.4,52,2,130.0,51.9,304.0,0,Bournemouth,António João Pereira de Albuquerque Tavares da Silva
+António João,Pereira de Albuquerque Tavares da Silva,3,5.1,4.5,52,2,130.0,51.9,304.0,0,Bournemouth,António João Pereira de Albuquerque Tavares da Silva
 Juanlu,Sánchez,3,4.4,0.1,1,2,0.0,1.0,4.2,0,Bournemouth,Juanlu Sánchez
 Daniel,Jebbison,3,5.0,0.1,3,4,21.0,1.6,3.6,0,Bournemouth,Daniel Jebbison
 Michele,Di Gregorio,3,4.5,0.0,0,1,0.0,0.0,0.0,0,Bournemouth,Michele Di Gregorio
@@ -98,14 +98,14 @@ Caoimhín,Kelleher,4,5.0,5.9,48,1,0.0,0.0,290.6,38,Brentford,Caoimhín Kelleher
 Hákon Rafn,Valdimarsson,4,4.4,0.1,0,1,0.0,0.0,0.0,0,Brentford,Hákon Rafn Valdimarsson
 Nathan,Collins,4,5.4,0.7,11,2,53.0,22.6,52.8,0,Brentford,Nathan Collins
 Sepp,van den Berg,4,4.9,0.2,27,2,52.0,17.4,126.8,0,Brentford,Sepp van den Berg
-Keane,Lewis-Potter,4,5.5,2.2,58,3,182.0,234.5,260.8,0,Brentford,Keane Lewis-Potter
-Kristoffer,Ajer,4,4.5,4.2,62,2,121.0,49.7,309.0,0,Brentford,Kristoffer Ajer
+Keane,Lewis-Potter,4,5.5,2.3,58,3,182.0,234.5,260.8,0,Brentford,Keane Lewis-Potter
+Kristoffer,Ajer,4,4.5,4.5,62,2,121.0,49.7,309.0,0,Brentford,Kristoffer Ajer
 Michael,Kayode,4,4.5,6.3,49,2,88.0,137.4,172.0,0,Brentford,Michael Kayode
 Rico,Henry,4,4.3,0.1,1,2,0.0,0.0,0.0,0,Brentford,Rico Henry
 Aaron,Hickey,4,4.5,0.1,9,2,13.0,13.1,71.4,0,Brentford,Aaron Hickey
 Kim,Ji-soo,4,4.4,0.0,0,2,0.0,0.0,0.0,0,Brentford,Kim Ji-soo
 Jannik,Schuster,4,4.4,0.3,22,2,16.0,11.6,108.0,0,Brentford,Jannik Schuster
-Kevin,Schade,4,6.0,10.1,53,3,247.0,56.2,194.0,0,Brentford,Kevin Schade
+Kevin,Schade,4,6.0,9.4,53,3,247.0,56.2,194.0,0,Brentford,Kevin Schade
 Dango,Ouattara,4,6.2,0.5,43,3,134.0,152.1,168.6,0,Brentford,Dango Ouattara
 Mikkel,Damsgaard,4,5.2,0.3,25,3,76.0,253.8,105.8,0,Brentford,Mikkel Damsgaard
 Mathias,Jensen,4,5.4,0.1,19,3,27.0,123.2,62.6,0,Brentford,Mathias Jensen
@@ -115,20 +115,20 @@ Fábio,Freitas Gouveia Carvalho,4,5.0,0.0,12,3,71.0,2.4,68.6,0,Brentford,Fábio 
 Yehor,Yarmoliuk,4,4.7,0.4,19,3,43.0,88.6,111.0,0,Brentford,Yehor Yarmoliuk
 Josh,Dasilva,4,4.8,0.0,0,3,0.0,0.0,0.0,0,Brentford,Josh Dasilva
 Jaidon,Anthony,4,5.9,0.2,40,3,194.0,191.7,159.0,0,Brentford,Jaidon Anthony
-Igor Thiago,Nascimento Rodrigues,4,7.7,6.0,30,4,223.0,125.1,144.0,0,Brentford,Igor Thiago Nascimento Rodrigues
+Igor Thiago,Nascimento Rodrigues,4,7.7,5.9,30,4,223.0,125.1,144.0,0,Brentford,Igor Thiago Nascimento Rodrigues
 Kaye,Furo,4,4.4,0.5,0,4,0.0,0.0,0.0,0,Brentford,Kaye Furo
 Callum,Wilson,4,5.3,0.3,20,4,107.0,48.9,81.8,0,Brentford,Callum Wilson
-Mamadou,Sangaré,4,5.3,5.2,36,3,46.0,96.0,155.4,0,Brentford,Mamadou Sangaré
+Mamadou,Sangaré,4,5.3,5.1,36,3,46.0,96.0,155.4,0,Brentford,Mamadou Sangaré
 El Hadji Malick,Diouf,4,4.4,0.1,8,2,12.0,47.6,43.8,0,Brentford,El Hadji Malick Diouf
 Gustavo,Nunes Fernandes Gomes,4,4.5,0.0,0,3,0.0,0.0,0.0,0,Brentford,Gustavo Nunes Fernandes Gomes
 Benjamin,Fredrick,4,4.0,0.0,0,2,0.0,0.0,0.0,0,Brentford,Benjamin Fredrick
 Ellery,Balcombe,4,4.0,0.1,0,1,0.0,0.0,0.0,0,Brentford,Ellery Balcombe
-Bart,Verbruggen,5,4.8,25.7,61,1,0.0,3.0,295.2,30,Brighton,Bart Verbruggen
+Bart,Verbruggen,5,4.8,25.6,61,1,0.0,3.0,295.2,30,Brighton,Bart Verbruggen
 Jason,Steele,5,3.9,3.2,0,1,0.0,0.0,0.0,0,Brighton,Jason Steele
 Ferdi,Kadıoğlu,5,4.3,1.2,31,2,41.0,87.3,84.0,0,Brighton,Ferdi Kadıoğlu
-Olivier,Boscagli,5,4.5,0.7,51,2,34.0,242.8,165.6,0,Brighton,Olivier Boscagli
-Maxim,De Cuyper,5,5.6,51.2,78,2,170.0,410.8,220.8,0,Brighton,Maxim De Cuyper
-Lewis,Dunk,5,4.5,1.5,42,2,30.0,58.3,218.4,0,Brighton,Lewis Dunk
+Olivier,Boscagli,5,4.5,0.6,51,2,34.0,242.8,165.6,0,Brighton,Olivier Boscagli
+Maxim,De Cuyper,5,5.6,51.3,78,2,170.0,410.8,220.8,0,Brighton,Maxim De Cuyper
+Lewis,Dunk,5,4.5,1.4,42,2,30.0,58.3,218.4,0,Brighton,Lewis Dunk
 Diego,Coppola,5,4.5,0.0,0,2,0.0,0.0,0.0,0,Brighton,Diego Coppola
 Igor Julio,dos Santos de Paulo,5,4.5,0.0,0,2,0.0,0.0,0.0,0,Brighton,Igor Julio dos Santos de Paulo
 João Pedro,Loureiro da Costa,5,4.5,0.0,17,2,43.0,54.1,70.6,0,Brighton,João Pedro Loureiro da Costa
@@ -136,32 +136,32 @@ Michael,Svoboda,5,5.0,0.1,4,2,7.0,2.8,16.6,0,Brighton,Michael Svoboda
 Mitoma,Kaoru,5,5.9,0.0,0,3,0.0,0.0,0.0,0,Brighton,Mitoma Kaoru
 Yankuba,Minteh,5,5.8,0.0,3,3,13.0,1.6,12.2,0,Brighton,Yankuba Minteh
 Jack,Hinshelwood,5,5.9,0.5,26,3,117.0,17.7,113.2,0,Brighton,Jack Hinshelwood
-Pascal,Groß,5,6.4,49.6,76,3,200.0,516.3,358.2,0,Brighton,Pascal Groß
+Pascal,Groß,5,6.4,49.0,76,3,200.0,516.3,358.2,0,Brighton,Pascal Groß
 Georginio,Rutter,5,5.2,0.4,18,4,183.0,71.6,81.6,0,Brighton,Georginio Rutter
 Matt,O'Riley,5,5.4,0.1,2,3,19.0,10.5,8.2,0,Brighton,Matt O'Riley
-Diego,Gómez Amarilla,5,5.1,4.5,56,3,337.0,257.4,243.8,0,Brighton,Diego Gómez Amarilla
+Diego,Gómez Amarilla,5,5.1,4.4,56,3,337.0,257.4,243.8,0,Brighton,Diego Gómez Amarilla
 Facundo,Buonanotte,5,5.0,0.0,0,3,0.0,0.0,0.0,0,Brighton,Facundo Buonanotte
-Yasin,Ayari,5,5.5,2.3,51,3,205.0,154.4,169.4,0,Brighton,Yasin Ayari
+Yasin,Ayari,5,5.5,2.2,51,3,205.0,154.4,169.4,0,Brighton,Yasin Ayari
 Mats,Wieffer,5,4.8,0.1,9,2,19.0,53.5,42.8,0,Brighton,Mats Wieffer
 Harry,Howell,5,4.5,0.0,0,3,0.0,0.0,0.0,0,Brighton,Harry Howell
 Tom,Watson,5,5.0,0.0,0,3,0.0,0.0,0.0,0,Brighton,Tom Watson
 Nehemiah,Oriola,5,4.3,0.2,0,3,0.0,0.0,0.0,0,Brighton,Nehemiah Oriola
 Zadok,Yohanna,5,4.7,0.0,1,3,0.0,1.3,0.2,0,Brighton,Zadok Yohanna
 Stefanos,Tzimas,5,5.4,0.0,0,4,0.0,0.0,0.0,0,Brighton,Stefanos Tzimas
-Charalampos,Kostoulas,5,5.7,7.3,48,4,248.0,136.7,197.2,0,Brighton,Charalampos Kostoulas
+Charalampos,Kostoulas,5,5.6,6.7,48,4,248.0,136.7,197.2,0,Brighton,Charalampos Kostoulas
 Evan,Ferguson,5,4.9,0.0,0,4,0.0,0.0,0.0,0,Brighton,Evan Ferguson
 Pascal,Struijk,5,4.9,0.1,5,2,11.0,13.6,40.6,0,Brighton,Pascal Struijk
-Luka,Vušković,5,5.4,11.8,71,2,137.0,48.5,247.4,0,Brighton,Luka Vušković
+Luka,Vušković,5,5.4,11.0,71,2,137.0,48.5,247.4,0,Brighton,Luka Vušković
 Promise,David,5,5.9,0.2,1,4,4.0,3.7,0.0,0,Brighton,Promise David
 Ibrahim,Osman,5,4.9,0.0,5,3,21.0,22.5,9.4,0,Brighton,Ibrahim Osman
-Malick,Yalcouyé,5,4.4,2.0,25,3,117.0,85.7,137.2,0,Brighton,Malick Yalcouyé
+Malick,Yalcouyé,5,4.4,1.9,25,3,117.0,85.7,137.2,0,Brighton,Malick Yalcouyé
 Jaouen,Hadjam,5,4.5,0.0,9,2,19.0,1.0,43.2,0,Brighton,Jaouen Hadjam
 Amario,Cozier-Duberry,5,5.0,0.0,0,3,0.0,0.0,0.0,0,Brighton,Amario Cozier-Duberry
 José María,Andrés Baixauli,5,5.5,0.1,23,3,49.0,65.7,131.6,0,Brighton,José María Andrés Baixauli
 Femi,Azeez,5,5.5,0.0,0,3,0.0,0.0,0.0,0,Brighton,Femi Azeez
 Younes,Ibrahim,5,4.5,0.0,0,3,0.0,0.0,0.0,0,Brighton,Younes Ibrahim
 Emiliano,Martínez Romero,6,4.9,3.1,23,1,0.0,30.0,259.4,33,Chelsea,Emiliano Martínez Romero
-Morgan,Rogers,6,8.3,53.7,59,3,270.0,274.2,299.2,0,Chelsea,Morgan Rogers
+Morgan,Rogers,6,8.2,52.7,59,3,270.0,274.2,299.2,0,Chelsea,Morgan Rogers
 Jordan,Henderson,6,4.9,1.1,30,3,39.0,145.2,161.0,0,Chelsea,Jordan Henderson
 Danny,Welbeck,6,5.8,0.7,11,4,33.0,37.3,15.0,0,Chelsea,Danny Welbeck
 Robert,Lynch Sánchez,6,4.9,0.5,2,1,0.0,0.0,21.4,4,Chelsea,Robert Lynch Sánchez
@@ -172,11 +172,11 @@ Malo,Gusto,6,4.8,0.7,8,2,32.0,74.5,52.8,0,Chelsea,Malo Gusto
 Wesley,Fofana,6,5.0,0.3,21,2,32.0,35.4,161.0,0,Chelsea,Wesley Fofana
 Benoît,Badiashile Mukinayi,6,4.5,0.0,0,2,0.0,0.0,0.0,0,Chelsea,Benoît Badiashile Mukinayi
 Jorrel,Hato,6,4.4,0.4,25,2,17.0,60.9,98.4,0,Chelsea,Jorrel Hato
-Levi,Samuels Colwill,6,4.8,0.9,21,2,31.0,38.5,170.4,0,Chelsea,Levi Samuels Colwill
+Levi,Samuels Colwill,6,4.8,0.8,21,2,31.0,38.5,170.4,0,Chelsea,Levi Samuels Colwill
 Mamadou,Sarr,6,4.5,0.0,0,2,0.0,0.0,0.0,0,Chelsea,Mamadou Sarr
 Josh,Acheampong,6,4.5,0.5,26,2,27.0,52.9,149.2,0,Chelsea,Josh Acheampong
-Marco,Palestra,6,5.3,0.5,11,2,0.0,18.1,22.6,0,Chelsea,Marco Palestra
-Cole,Palmer,6,9.7,24.4,51,3,272.0,326.8,260.6,0,Chelsea,Cole Palmer
+Marco,Palestra,6,5.2,0.5,11,2,0.0,18.1,22.6,0,Chelsea,Marco Palestra
+Cole,Palmer,6,9.7,23.2,51,3,272.0,326.8,260.6,0,Chelsea,Cole Palmer
 Pedro,Lomba Neto,6,6.6,4.2,51,3,271.0,255.0,258.4,0,Chelsea,Pedro Lomba Neto
 Estêvão,Almeida de Oliveira Gonçalves,6,6.3,0.7,12,3,136.0,94.5,43.2,0,Chelsea,Estêvão Almeida de Oliveira Gonçalves
 Jamie,Bynoe-Gittens,6,5.8,0.0,0,3,0.0,0.0,0.0,0,Chelsea,Jamie Bynoe-Gittens
@@ -184,11 +184,11 @@ Moisés,Caicedo Corozo,6,5.3,1.0,19,3,18.0,56.2,81.8,0,Chelsea,Moisés Caicedo C
 Roméo,Lavia,6,5.0,0.2,28,3,77.0,83.0,152.8,0,Chelsea,Roméo Lavia
 Dário,Luís Essugo,6,4.5,0.1,0,3,0.0,0.0,0.0,0,Chelsea,Dário Luís Essugo
 Geovany,Quenda,6,5.2,0.0,10,3,34.0,16.2,17.0,0,Chelsea,Geovany Quenda
-João Pedro,Junqueira de Jesus,6,7.5,25.5,47,4,212.0,98.5,229.2,0,Chelsea,João Pedro Junqueira de Jesus
+João Pedro,Junqueira de Jesus,6,7.5,24.9,47,4,212.0,98.5,229.2,0,Chelsea,João Pedro Junqueira de Jesus
 Marc,Guiu Paz,6,5.0,0.1,0,4,0.0,0.0,0.0,0,Chelsea,Marc Guiu Paz
 Shumaira,Mheuka,6,4.5,0.4,0,4,0.0,0.0,0.0,0,Chelsea,Shumaira Mheuka
-Emmanuel,Emegha,6,4.9,0.5,21,4,57.0,1.6,99.0,0,Chelsea,Emmanuel Emegha
-Maxence,Lacroix,6,5.8,4.0,24,2,21.0,15.1,170.6,0,Chelsea,Maxence Lacroix
+Emmanuel,Emegha,6,4.9,1.0,21,4,57.0,1.6,99.0,0,Chelsea,Emmanuel Emegha
+Maxence,Lacroix,6,5.8,3.9,24,2,21.0,15.1,170.6,0,Chelsea,Maxence Lacroix
 Mike,Penders,6,4.4,0.3,9,1,0.0,0.0,49.0,8,Chelsea,Mike Penders
 Aaron,Anselmino,6,4.5,0.0,0,2,0.0,0.0,0.0,0,Chelsea,Aaron Anselmino
 Valentín,Barco,6,5.3,0.1,4,3,15.0,10.7,14.0,0,Chelsea,Valentín Barco
@@ -196,14 +196,14 @@ Pep,Chavarría,6,4.9,0.2,15,2,16.0,87.5,99.2,0,Chelsea,Pep Chavarría
 Mahdi,Nicoll-Jazuli,6,4.5,0.0,1,3,0.0,1.7,4.6,0,Chelsea,Mahdi Nicoll-Jazuli
 Teddy,Sharman-Lowe,6,4.0,0.1,0,1,0.0,0.0,0.0,0,Chelsea,Teddy Sharman-Lowe
 Olutayo,Subuloye,6,4.0,0.0,0,2,0.0,0.0,0.0,0,Chelsea,Olutayo Subuloye
-Ethan,Pinnock,7,4.5,0.1,32,2,37.0,22.0,248.8,0,Coventry City,Ethan Pinnock
-Frank,Onyeka,7,4.8,0.1,15,3,32.0,22.4,55.2,0,Coventry City,Frank Onyeka
-Carl,Rushworth,7,4.5,0.8,30,1,0.0,10.0,246.2,28,Coventry City,Carl Rushworth
+Ethan,Pinnock,7,4.5,0.1,38,2,37.0,22.0,248.8,0,Coventry City,Ethan Pinnock
+Frank,Onyeka,7,4.8,0.1,16,3,32.0,22.4,55.2,0,Coventry City,Frank Onyeka
+Carl,Rushworth,7,4.5,0.8,36,1,0.0,10.0,246.2,30,Coventry City,Carl Rushworth
 Oliver,Dovin,7,4.0,0.7,0,1,0.0,0.0,0.0,0,Coventry City,Oliver Dovin
 Ben,Wilson,7,4.4,0.3,0,1,0.0,0.0,0.0,0,Coventry City,Ben Wilson
-Bobby,Thomas,7,4.0,6.7,36,2,87.0,47.4,209.6,0,Coventry City,Bobby Thomas
+Bobby,Thomas,7,4.0,6.6,44,2,87.0,47.4,209.6,0,Coventry City,Bobby Thomas
 Liam,Kitching,7,4.0,0.2,0,2,0.0,0.0,0.0,0,Coventry City,Liam Kitching
-Milan,van Ewijk,7,3.9,6.5,22,2,27.0,158.7,185.8,0,Coventry City,Milan van Ewijk
+Milan,van Ewijk,7,3.9,6.4,30,2,27.0,158.7,185.8,0,Coventry City,Milan van Ewijk
 Jay,Dasilva,7,4.0,1.3,30,2,41.0,146.1,201.6,0,Coventry City,Jay Dasilva
 Kaine,Kesler-Hayden,7,3.9,0.1,1,2,0.0,0.7,2.2,0,Coventry City,Kaine Kesler-Hayden
 Jake,Bidwell,7,4.0,0.1,0,2,0.0,0.0,0.0,0,Coventry City,Jake Bidwell
@@ -211,35 +211,35 @@ Joel,Latibeaudiere,7,3.9,0.0,1,2,0.0,0.0,7.0,0,Coventry City,Joel Latibeaudiere
 Luke,Woolfenden,7,3.9,0.1,0,2,0.0,0.0,0.0,0,Coventry City,Luke Woolfenden
 Miguel,Brau,7,4.0,0.0,0,2,0.0,0.0,0.0,0,Coventry City,Miguel Brau
 Aurèle,Amenda,7,3.9,0.4,4,2,15.0,14.5,62.8,0,Coventry City,Aurèle Amenda
-Jack,Rudoni,7,5.0,2.2,51,3,208.0,336.8,251.8,0,Coventry City,Jack Rudoni
-Matt,Grimes,7,4.7,0.1,21,3,8.0,92.2,115.0,0,Coventry City,Matt Grimes
-Tatsuhiro,Sakamoto,7,4.8,0.1,23,3,77.0,34.6,111.8,0,Coventry City,Tatsuhiro Sakamoto
-Ephron,Mason-Clark,7,5.2,0.1,10,3,62.0,69.7,22.0,0,Coventry City,Ephron Mason-Clark
+Jack,Rudoni,7,5.0,2.5,60,3,208.0,336.8,251.8,0,Coventry City,Jack Rudoni
+Matt,Grimes,7,4.7,0.1,24,3,8.0,92.2,115.0,0,Coventry City,Matt Grimes
+Tatsuhiro,Sakamoto,7,4.8,0.1,26,3,77.0,34.6,111.8,0,Coventry City,Tatsuhiro Sakamoto
+Ephron,Mason-Clark,7,5.2,0.1,11,3,62.0,69.7,22.0,0,Coventry City,Ephron Mason-Clark
 Josh,Eccles,7,4.8,0.0,0,3,0.0,0.0,0.0,0,Coventry City,Josh Eccles
-Victor,Torp,7,5.3,0.1,15,3,28.0,99.5,62.6,0,Coventry City,Victor Torp
+Victor,Torp,7,5.3,0.1,18,3,28.0,99.5,62.6,0,Coventry City,Victor Torp
 George,Shepherd,7,4.3,0.2,0,3,0.0,0.0,0.0,0,Coventry City,George Shepherd
 Loum,Tchaouna,7,5.2,0.1,6,3,50.0,50.8,25.4,0,Coventry City,Loum Tchaouna
 Raphael,Borges Rodrigues,7,4.5,0.0,0,3,0.0,0.0,0.0,0,Coventry City,Raphael Borges Rodrigues
 Kai,Andrews,7,4.5,0.2,0,3,0.0,0.0,0.0,0,Coventry City,Kai Andrews
 Haji,Wright,7,5.3,0.1,0,4,0.0,0.0,0.0,0,Coventry City,Haji Wright
-Brandon,Thomas-Asante,7,5.0,0.8,28,4,168.0,41.6,98.6,0,Coventry City,Brandon Thomas-Asante
+Brandon,Thomas-Asante,7,5.0,0.8,41,4,168.0,41.6,98.6,0,Coventry City,Brandon Thomas-Asante
 Ellis,Simms,7,4.8,0.5,11,4,54.0,25.2,42.8,0,Coventry City,Ellis Simms
 Jahnoah,Markelo,7,5.0,0.0,0,4,0.0,0.0,0.0,0,Coventry City,Jahnoah Markelo
 Norman,Bassette,7,4.5,0.0,0,4,0.0,0.0,0.0,0,Coventry City,Norman Bassette
 Taiwo,Awoniyi,7,5.4,0.3,21,4,155.0,61.4,88.6,0,Coventry City,Taiwo Awoniyi
 Caleb,Yirenkyi,7,4.7,0.1,19,3,12.0,62.8,54.8,0,Coventry City,Caleb Yirenkyi
-Gustavo,Hamer,7,5.2,0.1,9,3,5.0,53.7,17.0,0,Coventry City,Gustavo Hamer
-Sidiki,Cherif,7,5.0,0.3,21,4,53.0,17.4,45.4,0,Coventry City,Sidiki Cherif
+Gustavo,Hamer,7,5.2,0.1,10,3,5.0,53.7,17.0,0,Coventry City,Gustavo Hamer
+Sidiki,Cherif,7,5.0,0.3,22,4,53.0,17.4,45.4,0,Coventry City,Sidiki Cherif
 Dan,Bentley,7,3.9,0.8,0,1,0.0,0.0,0.0,0,Coventry City,Dan Bentley
-Yann,Gboho,7,5.5,0.0,13,3,75.0,44.2,63.0,0,Coventry City,Yann Gboho
-Stephen,Mfuni,7,4.0,0.2,25,2,137.0,18.4,151.6,0,Coventry City,Stephen Mfuni
+Yann,Gboho,7,5.5,0.0,16,3,75.0,44.2,63.0,0,Coventry City,Yann Gboho
+Stephen,Mfuni,7,4.0,0.2,35,2,137.0,18.4,151.6,0,Coventry City,Stephen Mfuni
 Evann,Guessand,8,5.3,0.0,7,3,32.0,21.6,10.8,0,Crystal Palace,Evann Guessand
 Axel,Disasi,8,4.4,0.1,12,2,30.0,19.5,153.6,0,Crystal Palace,Axel Disasi
 Dean,Henderson,8,4.9,1.0,13,1,0.0,0.1,240.0,30,Crystal Palace,Dean Henderson
 Walter,Benítez,8,4.5,0.1,13,1,0.0,0.0,106.4,14,Crystal Palace,Walter Benítez
 Chris,Richards,8,4.9,0.5,33,2,60.0,65.8,317.2,0,Crystal Palace,Chris Richards
 Jaydee,Canvot,8,4.7,0.2,16,2,13.0,51.2,173.0,0,Crystal Palace,Jaydee Canvot
-Tyrick,Mitchell,8,4.4,4.2,35,2,87.0,160.1,273.0,0,Crystal Palace,Tyrick Mitchell
+Tyrick,Mitchell,8,4.4,4.0,35,2,87.0,160.1,273.0,0,Crystal Palace,Tyrick Mitchell
 Borna,Sosa,8,4.5,0.0,0,2,0.0,0.0,0.0,0,Crystal Palace,Borna Sosa
 Chadi,Riad Dnanou,8,4.3,0.0,1,2,0.0,1.3,12.6,0,Crystal Palace,Chadi Riad Dnanou
 Oscar,Mingueza,8,4.2,0.0,4,2,6.0,33.3,41.0,0,Crystal Palace,Oscar Mingueza
@@ -274,14 +274,14 @@ Brennan,Johnson,9,5.8,0.1,17,3,46.0,81.0,38.0,0,Everton,Brennan Johnson
 Jordan,Pickford,9,5.5,8.2,42,1,0.0,0.0,265.4,33,Everton,Jordan Pickford
 Mark,Travers,9,5.0,0.0,0,1,0.0,0.0,0.0,0,Everton,Mark Travers
 Tom,King,9,4.5,0.0,0,1,0.0,0.0,0.0,0,Everton,Tom King
-James,Tarkowski,9,6.1,14.0,52,2,36.0,52.5,277.4,0,Everton,James Tarkowski
+James,Tarkowski,9,6.1,13.0,52,2,36.0,52.5,277.4,0,Everton,James Tarkowski
 Jarrad,Branthwaite,9,5.5,2.2,49,2,141.0,45.2,295.0,0,Everton,Jarrad Branthwaite
 Michael,Keane,9,4.7,0.6,6,2,13.0,1.1,57.8,0,Everton,Michael Keane
 Jake,O'Brien,9,4.8,0.3,19,2,63.0,20.1,89.0,0,Everton,Jake O'Brien
 Vitalii,Mykolenko,9,4.6,2.4,46,2,43.0,124.9,240.0,0,Everton,Vitalii Mykolenko
 Nathan,Patterson,9,4.5,0.0,0,2,0.0,0.0,0.0,0,Everton,Nathan Patterson
 Adam,Aznou,9,4.0,0.1,0,2,0.0,0.0,0.0,0,Everton,Adam Aznou
-Kiernan,Dewsbury-Hall,9,6.7,6.8,58,3,239.0,348.5,277.4,0,Everton,Kiernan Dewsbury-Hall
+Kiernan,Dewsbury-Hall,9,6.7,6.7,58,3,239.0,348.5,277.4,0,Everton,Kiernan Dewsbury-Hall
 Jack,Grealish,9,6.5,0.3,12,3,76.0,163.2,60.0,0,Everton,Jack Grealish
 James,Garner,9,6.0,0.2,31,3,46.0,207.4,174.8,0,Everton,James Garner
 Tyrique,George,9,5.5,0.4,32,3,136.0,191.3,121.8,0,Everton,Tyrique George
@@ -291,44 +291,44 @@ Tyler,Dibling,9,5.3,0.0,7,3,44.0,66.3,38.0,0,Everton,Tyler Dibling
 Merlin,Röhl,9,4.9,0.0,18,3,35.0,71.0,89.4,0,Everton,Merlin Röhl
 Hayden,Hackney,9,5.3,0.1,19,3,53.0,79.6,66.8,0,Everton,Hayden Hackney
 Norberto Bercique,Gomes Betuncal,9,5.4,0.4,2,4,5.0,0.3,3.0,0,Everton,Norberto Bercique Gomes Betuncal
-Thierno,Barry,9,5.7,10.7,59,4,526.0,134.4,284.8,0,Everton,Thierno Barry
+Thierno,Barry,9,5.7,10.5,59,4,526.0,134.4,284.8,0,Everton,Thierno Barry
 Ainsley,Maitland-Niles,9,4.4,1.0,26,2,8.0,67.4,95.2,0,Everton,Ainsley Maitland-Niles
 Braiden,Graham,9,4.4,0.1,0,3,0.0,0.0,0.0,0,Everton,Braiden Graham
 Bernd,Leno,10,4.5,4.1,43,1,0.0,0.0,287.6,33,Fulham,Bernd Leno
 Benjamin,Lecomte,10,4.0,0.9,0,1,0.0,0.0,0.0,0,Fulham,Benjamin Lecomte
 Alfie,McNally,10,4.0,0.1,0,1,0.0,0.0,0.0,0,Fulham,Alfie McNally
 Joachim,Andersen,10,5.0,0.1,3,2,8.0,35.8,52.2,0,Fulham,Joachim Andersen
-Antonee,Robinson,10,4.4,1.2,34,2,49.0,169.8,175.8,0,Fulham,Antonee Robinson
+Antonee,Robinson,10,4.4,1.1,34,2,49.0,169.8,175.8,0,Fulham,Antonee Robinson
 Jorge,Cuenca Barreno,10,4.4,0.0,3,2,0.0,21.3,32.8,0,Fulham,Jorge Cuenca Barreno
 Kenny,Tete,10,4.4,0.2,11,2,6.0,40.9,90.2,0,Fulham,Kenny Tete
 Calvin,Bassey,10,4.5,1.2,40,2,77.0,28.1,243.4,0,Fulham,Calvin Bassey
 Timothy,Castagne,10,4.5,1.1,45,2,124.0,91.1,148.0,0,Fulham,Timothy Castagne
-Alex,Iwobi,10,5.4,1.3,43,3,145.0,420.6,167.0,0,Fulham,Alex Iwobi
+Alex,Iwobi,10,5.4,1.2,43,3,145.0,420.6,167.0,0,Fulham,Alex Iwobi
 Emile,Smith Rowe,10,5.2,0.2,3,3,9.0,25.1,6.6,0,Fulham,Emile Smith Rowe
 Kevin,Santos Lopes de Macedo,10,5.2,0.0,5,3,39.0,7.1,16.2,0,Fulham,Kevin Santos Lopes de Macedo
-Oscar,Bobb,10,5.5,0.5,41,3,272.0,266.9,144.6,0,Fulham,Oscar Bobb
+Oscar,Bobb,10,5.5,0.4,41,3,272.0,266.9,144.6,0,Fulham,Oscar Bobb
 Sander,Berge,10,4.8,0.2,31,3,103.0,159.8,175.2,0,Fulham,Sander Berge
 Tom,Cairney,10,4.9,0.0,4,3,7.0,38.0,20.6,0,Fulham,Tom Cairney
-Josh,King,10,5.3,2.4,47,3,314.0,197.9,184.6,0,Fulham,Josh King
+Josh,King,10,5.3,2.3,47,3,314.0,197.9,184.6,0,Fulham,Josh King
 Ryan,Sessegnon,10,4.3,0.2,11,2,65.0,60.8,86.0,0,Fulham,Ryan Sessegnon
-Harrison,Reed,10,4.3,1.0,0,3,0.0,0.0,0.0,0,Fulham,Harrison Reed
+Harrison,Reed,10,4.3,0.9,0,3,0.0,0.0,0.0,0,Fulham,Harrison Reed
 Rodrigo,Muniz Carvalho,10,5.3,0.4,27,4,142.0,39.4,112.6,0,Fulham,Rodrigo Muniz Carvalho
 Jonah,Kusi-Asare,10,4.3,3.8,0,4,0.0,0.0,0.0,0,Fulham,Jonah Kusi-Asare
-Gonzalo,García,10,5.7,2.6,26,4,214.0,101.6,68.8,0,Fulham,Gonzalo García
+Gonzalo,García,10,5.7,2.5,26,4,214.0,101.6,68.8,0,Fulham,Gonzalo García
 César,Palacios,10,5.2,0.1,21,3,73.0,48.8,55.8,0,Fulham,César Palacios
 Shea,Charles,10,4.9,0.1,29,3,58.0,138.9,182.6,0,Fulham,Shea Charles
 Luc,De Fougerolles,10,4.0,0.1,0,2,0.0,0.0,0.0,0,Fulham,Luc De Fougerolles
-Macaulay,Zepa,10,4.4,0.4,0,3,0.0,0.0,0.0,0,Fulham,Macaulay Zepa
+Macaulay,Zepa,10,4.4,0.3,0,3,0.0,0.0,0.0,0,Fulham,Macaulay Zepa
 Hugo,Larsson,10,5.0,0.0,10,3,23.0,13.7,21.0,0,Fulham,Hugo Larsson
 Manuel Ángel,Morán Ibáñez,10,5.0,0.0,0,3,0.0,0.3,0.6,0,Fulham,Manuel Ángel Morán Ibáñez
-David,Affengruber,10,4.5,0.5,37,2,50.0,35.6,201.4,0,Fulham,David Affengruber
+David,Affengruber,10,4.5,0.4,37,2,50.0,35.6,201.4,0,Fulham,David Affengruber
 Dino,Kaiser,10,4.0,0.0,0,1,0.0,0.0,0.0,0,Fulham,Dino Kaiser
 Tim,Iroegbunam,11,5.0,0.1,24,3,47.0,20.6,76.8,0,Hull City,Tim Iroegbunam
 Dillon,Phillips,11,3.9,1.2,0,1,0.0,0.0,0.0,0,Hull City,Dillon Phillips
 Jack,Butland,11,4.4,0.1,0,1,0.0,0.0,0.0,0,Hull City,Jack Butland
 Harvey,Cartwright,11,4.0,0.0,0,1,0.0,0.0,0.0,0,Hull City,Harvey Cartwright
 Thimothée,Lo-Tutala,11,4.0,0.0,0,1,0.0,0.0,0.0,0,Hull City,Thimothée Lo-Tutala
-John,Egan,11,4.0,5.9,38,2,61.0,26.4,208.2,0,Hull City,John Egan
+John,Egan,11,4.0,5.8,38,2,61.0,26.4,208.2,0,Hull City,John Egan
 Charlie,Hughes,11,3.9,0.1,0,2,0.0,0.0,0.0,0,Hull City,Charlie Hughes
 Semi,Ajayi,11,4.2,11.8,51,2,76.0,27.4,205.8,0,Hull City,Semi Ajayi
 Lewie,Coyle,11,4.0,0.6,31,2,20.0,39.6,59.6,0,Hull City,Lewie Coyle
@@ -337,7 +337,7 @@ Ryan,Giles,11,4.0,2.2,32,2,12.0,154.9,113.0,0,Hull City,Ryan Giles
 Matty,Jacob,11,4.0,0.0,0,2,0.0,0.0,0.0,0,Hull City,Matty Jacob
 Cathal,McCarthy,11,4.0,0.1,0,2,0.0,0.0,0.0,0,Hull City,Cathal McCarthy
 Paddy,McNair,11,3.9,0.1,1,2,0.0,0.0,4.2,0,Hull City,Paddy McNair
-Mohamed,Belloumi,11,5.2,9.0,58,3,219.0,177.5,266.8,0,Hull City,Mohamed Belloumi
+Mohamed,Belloumi,11,5.2,8.8,58,3,219.0,177.5,266.8,0,Hull City,Mohamed Belloumi
 Liam,Millar,11,5.0,0.0,6,3,15.0,1.1,36.0,0,Hull City,Liam Millar
 Kieran,Dowell,11,4.3,0.2,0,3,0.0,0.0,0.0,0,Hull City,Kieran Dowell
 Matt,Crooks,11,4.4,0.5,10,3,30.0,30.7,55.0,0,Hull City,Matt Crooks
@@ -346,7 +346,7 @@ Eliot,Matazo,11,4.5,0.0,0,3,0.0,0.0,0.0,0,Hull City,Eliot Matazo
 Abdülkadir,Ömür,11,4.8,0.0,0,3,0.0,0.0,0.0,0,Hull City,Abdülkadir Ömür
 Abu,Kamara,11,5.0,0.0,0,3,0.0,0.0,0.0,0,Hull City,Abu Kamara
 Óscar,Zambrano,11,4.4,0.1,0,3,0.0,0.0,0.0,0,Hull City,Óscar Zambrano
-Oli,McBurnie,11,5.5,2.9,63,4,280.0,152.7,286.0,0,Hull City,Oli McBurnie
+Oli,McBurnie,11,5.6,3.5,63,4,280.0,152.7,286.0,0,Hull City,Oli McBurnie
 David,Akintola,11,5.0,0.0,0,3,0.0,0.0,0.0,0,Hull City,David Akintola
 Darko,Gyabi,11,4.4,0.0,0,3,0.0,0.0,0.0,0,Hull City,Darko Gyabi
 Enis,Destan,11,4.5,0.1,0,4,0.0,0.0,0.0,0,Hull City,Enis Destan
@@ -354,7 +354,7 @@ Mason,Burstow,11,4.5,0.0,0,4,0.0,0.0,0.0,0,Hull City,Mason Burstow
 Joe,Gelhardt,11,5.0,0.0,13,3,86.0,7.5,49.4,0,Hull City,Joe Gelhardt
 Matt,Targett,11,3.9,1.0,1,2,0.0,0.0,0.4,0,Hull City,Matt Targett
 Hidemasa,Morita,11,4.9,0.0,5,3,0.0,25.0,26.6,0,Hull City,Hidemasa Morita
-Konstantinos,Tzolakis,11,4.7,14.2,60,1,0.0,10.0,393.8,50,Hull City,Konstantinos Tzolakis
+Konstantinos,Tzolakis,11,4.7,14.3,60,1,0.0,10.0,393.8,50,Hull City,Konstantinos Tzolakis
 Jens,Hjertø-Dahl,11,4.7,0.0,2,3,5.0,10.4,1.4,0,Hull City,Jens Hjertø-Dahl
 Elliot,Stroud,11,4.9,0.1,23,3,61.0,71.2,77.8,0,Hull City,Elliot Stroud
 Lucas,Herrington,11,3.9,0.5,10,2,11.0,25.3,97.4,0,Hull City,Lucas Herrington
@@ -366,66 +366,66 @@ Robinio,Vaz,11,5.0,0.1,5,4,4.0,13.6,2.6,0,Hull City,Robinio Vaz
 Brooke,Norton-Cuffy,11,3.9,0.4,6,2,30.0,18.0,41.6,0,Hull City,Brooke Norton-Cuffy
 Sorba,Thomas,11,5.5,0.0,21,3,50.0,111.4,70.6,0,Hull City,Sorba Thomas
 Christos,Mouzakitis,11,5.0,0.0,2,3,0.0,1.6,2.4,0,Hull City,Christos Mouzakitis
-Issa,Diop,12,3.8,9.1,22,2,20.0,30.1,242.2,0,Ipswich Town,Issa Diop
-Saša,Lukić,12,4.9,0.1,22,3,10.0,134.3,124.2,0,Ipswich Town,Saša Lukić
-Christian,Walton,12,4.4,0.5,18,1,0.0,10.0,212.8,28,Ipswich Town,Christian Walton
+Issa,Diop,12,3.8,9.0,25,2,20.0,30.1,242.2,0,Ipswich Town,Issa Diop
+Saša,Lukić,12,4.9,0.1,24,3,10.0,134.3,124.2,0,Ipswich Town,Saša Lukić
+Christian,Walton,12,4.4,0.5,21,1,0.0,10.0,212.8,34,Ipswich Town,Christian Walton
 Alex,Palmer,12,3.9,3.1,0,1,0.0,0.0,0.0,0,Ipswich Town,Alex Palmer
-David,Button,12,4.0,0.5,0,1,0.0,0.0,0.0,0,Ipswich Town,David Button
-Cédric,Kipré,12,3.9,0.7,0,2,0.0,0.0,0.0,0,Ipswich Town,Cédric Kipré
-Dara,O'Shea,12,4.0,2.6,34,2,64.0,103.0,334.8,0,Ipswich Town,Dara O'Shea
-Leif,Davis,12,4.0,5.9,38,2,157.0,171.4,287.2,0,Ipswich Town,Leif Davis
+David,Button,12,3.9,0.5,0,1,0.0,0.0,0.0,0,Ipswich Town,David Button
+Cédric,Kipré,12,3.8,0.7,0,2,0.0,0.0,0.0,0,Ipswich Town,Cédric Kipré
+Dara,O'Shea,12,4.0,2.5,37,2,64.0,103.0,334.8,0,Ipswich Town,Dara O'Shea
+Leif,Davis,12,4.0,5.9,39,2,157.0,171.4,287.2,0,Ipswich Town,Leif Davis
 Jacob,Greaves,12,3.8,1.1,5,2,10.0,27.7,84.0,0,Ipswich Town,Jacob Greaves
 Ben,Johnson,12,4.0,0.0,0,2,0.0,0.0,0.0,0,Ipswich Town,Ben Johnson
 Darnell,Furlong,12,3.9,0.5,2,2,0.0,1.3,9.8,0,Ipswich Town,Darnell Furlong
 Marcelino,Núñez,12,4.7,0.1,6,3,6.0,19.4,24.6,0,Ipswich Town,Marcelino Núñez
-Azor,Matusiwa,12,4.9,0.0,6,3,0.0,11.5,26.0,0,Ipswich Town,Azor Matusiwa
+Azor,Matusiwa,12,4.9,0.0,7,3,0.0,11.5,26.0,0,Ipswich Town,Azor Matusiwa
 Wes,Burns,12,5.0,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Wes Burns
 Jack,Taylor,12,4.4,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Jack Taylor
 Jack,Clarke,12,5.2,0.1,29,3,94.0,108.8,127.2,0,Ipswich Town,Jack Clarke
 Chiedozie,Ogbene,12,4.9,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Chiedozie Ogbene
-Abdul,Fatawu,12,5.4,0.1,20,3,93.0,205.9,107.6,0,Ipswich Town,Abdul Fatawu
-Emersonn,Correia da Silva,12,5.4,2.5,40,4,179.0,100.9,141.0,0,Ipswich Town,Emersonn Correia da Silva
+Abdul,Fatawu,12,5.4,0.1,21,3,93.0,205.9,107.6,0,Ipswich Town,Abdul Fatawu
+Emersonn,Correia da Silva,12,5.4,2.5,42,4,179.0,100.9,141.0,0,Ipswich Town,Emersonn Correia da Silva
 George,Hirst,12,5.0,0.1,0,4,0.0,0.0,0.0,0,Ipswich Town,George Hirst
-Jaden,Philogene,12,5.4,0.1,10,3,70.0,13.0,38.6,0,Ipswich Town,Jaden Philogene
+Jaden,Philogene,12,5.4,0.1,11,3,70.0,13.0,38.6,0,Ipswich Town,Jaden Philogene
 Sam,Szmodics,12,5.0,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Sam Szmodics
-Chuba,Akpom,12,5.0,0.7,12,4,34.0,6.0,37.6,0,Ipswich Town,Chuba Akpom
-Sindre,Walle Egeli,12,4.4,2.3,2,4,17.0,0.1,3.2,0,Ipswich Town,Sindre Walle Egeli
+Chuba,Akpom,12,5.0,0.7,13,4,34.0,6.0,37.6,0,Ipswich Town,Chuba Akpom
+Sindre,Walle Egeli,12,4.4,2.2,2,4,17.0,0.1,3.2,0,Ipswich Town,Sindre Walle Egeli
 Ali,Al-Hamadi,12,5.0,0.0,0,4,0.0,0.0,0.0,0,Ipswich Town,Ali Al-Hamadi
 Kasey,McAteer,12,4.3,0.8,3,3,7.0,1.8,4.6,0,Ipswich Town,Kasey McAteer
 Anis,Mehmeti,12,4.7,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Anis Mehmeti
 Kayne,van Oevelen,12,4.5,0.0,0,1,0.0,0.0,0.0,0,Ipswich Town,Kayne van Oevelen
 Daizen,Maeda,12,5.2,0.2,22,3,99.0,28.1,81.4,0,Ipswich Town,Daizen Maeda
 Kjell,Scherpen,12,4.4,0.4,7,1,0.0,0.0,103.6,15,Ipswich Town,Kjell Scherpen
-Florentino Ibrain,Morris Luís,12,4.8,0.1,22,3,40.0,77.5,121.8,0,Ipswich Town,Florentino Ibrain Morris Luís
-Julio,Enciso,12,5.5,1.2,46,3,230.0,238.3,208.8,0,Ipswich Town,Julio Enciso
-Abdoul,Ouattara,12,4.0,1.1,30,2,53.0,116.7,164.6,0,Ipswich Town,Abdoul Ouattara
+Florentino Ibrain,Morris Luís,12,4.8,0.1,23,3,40.0,77.5,121.8,0,Ipswich Town,Florentino Ibrain Morris Luís
+Julio,Enciso,12,5.5,1.3,48,3,230.0,238.3,208.8,0,Ipswich Town,Julio Enciso
+Abdoul,Ouattara,12,4.0,1.0,34,2,53.0,116.7,164.6,0,Ipswich Town,Abdoul Ouattara
 Cameron,Humphreys,12,4.5,0.0,0,3,0.0,0.0,0.0,0,Ipswich Town,Cameron Humphreys
-Exequiel,Palacios,12,5.0,0.1,32,3,10.0,116.5,152.4,0,Ipswich Town,Exequiel Palacios
-Zian,Flemming,12,5.5,0.1,17,4,123.0,37.0,89.0,0,Ipswich Town,Zian Flemming
+Exequiel,Palacios,12,5.0,0.1,34,3,10.0,116.5,152.4,0,Ipswich Town,Exequiel Palacios
+Zian,Flemming,12,5.5,0.1,18,4,123.0,37.0,89.0,0,Ipswich Town,Zian Flemming
 Harry,Wilson,13,6.1,1.1,17,3,34.0,151.6,63.2,0,Leeds,Harry Wilson
 Lucas Estella,Perri,13,4.5,0.2,0,1,0.0,0.0,0.0,0,Leeds,Lucas Estella Perri
 Jaka,Bijol,13,4.9,0.5,21,2,22.0,1.0,79.8,0,Leeds,Jaka Bijol
 Joe,Rodon,13,4.2,0.4,9,2,7.0,14.7,28.0,0,Leeds,Joe Rodon
-Jayden,Bogle,13,4.9,12.1,67,2,246.0,177.6,177.4,0,Leeds,Jayden Bogle
+Jayden,Bogle,13,4.9,11.4,67,2,246.0,177.6,177.4,0,Leeds,Jayden Bogle
 Gabriel,Gudmundsson,13,4.5,0.2,40,2,59.0,107.3,128.4,0,Leeds,Gabriel Gudmundsson
-James,Justin,13,4.6,3.0,61,2,99.0,137.3,248.2,0,Leeds,James Justin
+James,Justin,13,4.6,3.1,61,2,99.0,137.3,248.2,0,Leeds,James Justin
 Sebastiaan,Bornauw,13,4.5,0.0,0,2,0.0,0.0,0.0,0,Leeds,Sebastiaan Bornauw
-Tarik,Muharemović,13,5.2,9.5,66,2,121.0,44.5,344.6,0,Leeds,Tarik Muharemović
+Tarik,Muharemović,13,5.2,9.7,66,2,121.0,44.5,344.6,0,Leeds,Tarik Muharemović
 Anton,Stach,13,6.0,1.5,35,3,87.0,189.8,156.8,0,Leeds,Anton Stach
-Noah,Okafor,13,5.8,2.5,46,3,153.0,125.0,187.2,0,Leeds,Noah Okafor
+Noah,Okafor,13,5.8,2.4,46,3,153.0,125.0,187.2,0,Leeds,Noah Okafor
 Brenden,Aaronson,13,5.2,0.3,20,3,38.0,36.3,54.8,0,Leeds,Brenden Aaronson
 Ethan,Ampadu,13,5.3,0.7,44,3,28.0,182.1,188.2,0,Leeds,Ethan Ampadu
-Sean,Longstaff,13,4.8,0.1,27,3,83.0,88.9,130.8,0,Leeds,Sean Longstaff
+Sean,Longstaff,13,4.8,0.2,27,3,83.0,88.9,130.8,0,Leeds,Sean Longstaff
 Wilfried,Gnonto,13,5.0,0.0,0,3,0.0,0.0,0.0,0,Leeds,Wilfried Gnonto
 Jack,Harrison,13,5.0,0.0,0,3,0.0,0.0,0.0,0,Leeds,Jack Harrison
 Daniel,James,13,4.9,0.1,5,3,21.0,14.0,11.4,0,Leeds,Daniel James
 Ilia,Gruev,13,5.0,0.0,1,3,0.0,0.0,0.0,0,Leeds,Ilia Gruev
 Tanaka,Ao,13,4.9,0.3,32,3,66.0,47.7,116.4,0,Leeds,Tanaka Ao
-Dominic,Calvert-Lewin,13,6.1,19.8,55,4,348.0,135.4,240.8,0,Leeds,Dominic Calvert-Lewin
-Lukas,Nmecha,13,5.2,0.4,14,4,59.0,40.9,34.8,0,Leeds,Lukas Nmecha
+Dominic,Calvert-Lewin,13,6.1,19.7,55,4,348.0,135.4,240.8,0,Leeds,Dominic Calvert-Lewin
+Lukas,Nmecha,13,5.2,0.3,14,4,59.0,40.9,34.8,0,Leeds,Lukas Nmecha
 Joël,Piroe,13,5.0,0.0,0,4,0.0,0.0,0.0,0,Leeds,Joël Piroe
 Mateo,Joseph Fernández-Regatillo,13,4.4,0.0,0,4,0.0,0.0,0.0,0,Leeds,Mateo Joseph Fernández-Regatillo
-James,Trafford,13,5.1,9.4,63,1,0.0,0.0,313.8,42,Leeds,James Trafford
+James,Trafford,13,5.1,9.5,63,1,0.0,0.0,313.8,42,Leeds,James Trafford
 Nico,Elvedi,13,4.5,0.1,38,2,77.0,41.4,218.0,0,Leeds,Nico Elvedi
 Jayden,Lienou,13,4.0,0.1,0,2,0.0,0.0,0.0,0,Leeds,Jayden Lienou
 Alfie,Cresswell,13,4.5,0.1,0,3,0.0,0.0,0.0,0,Leeds,Alfie Cresswell
@@ -433,26 +433,26 @@ Alex,Cairns,13,4.0,0.2,0,1,0.0,0.0,0.0,0,Leeds,Alex Cairns
 Michael,Zetterer,13,4.0,0.7,0,1,0.0,0.0,0.0,0,Leeds,Michael Zetterer
 Melvin,Bard,13,4.5,0.0,4,2,2.0,11.2,20.6,0,Leeds,Melvin Bard
 Jean-Mattéo,Bahoya,13,4.8,0.0,3,3,3.0,11.2,1.0,0,Leeds,Jean-Mattéo Bahoya
-Alisson,Becker,14,5.5,5.0,52,1,0.0,10.1,226.8,32,Liverpool,Alisson Becker
+Alisson,Becker,14,5.5,5.1,52,1,0.0,10.1,226.8,32,Liverpool,Alisson Becker
 Giorgi,Mamardashvili,14,4.8,0.1,0,1,0.0,0.0,0.0,0,Liverpool,Giorgi Mamardashvili
 Freddie,Woodman,14,3.9,0.9,0,1,0.0,0.0,0.0,0,Liverpool,Freddie Woodman
 Armin,Pecsi,14,4.0,0.0,0,1,0.0,0.0,0.0,0,Liverpool,Armin Pecsi
 Vitezslav,Jaros,14,4.0,0.0,0,1,0.0,0.0,0.0,0,Liverpool,Vitezslav Jaros
 Harvey,Davies,14,4.0,0.1,0,1,0.0,0.0,0.0,0,Liverpool,Harvey Davies
-Virgil,van Dijk,14,6.4,15.3,53,2,81.0,86.0,290.6,0,Liverpool,Virgil van Dijk
+Virgil,van Dijk,14,6.4,16.0,53,2,81.0,86.0,290.6,0,Liverpool,Virgil van Dijk
 Jeremie,Frimpong,14,5.1,1.1,5,2,25.0,130.2,52.4,0,Liverpool,Jeremie Frimpong
 Milos,Kerkez,14,5.2,1.8,34,2,38.0,146.3,167.2,0,Liverpool,Milos Kerkez
 Joe,Gomez,14,4.9,0.0,4,2,0.0,0.2,13.4,0,Liverpool,Joe Gomez
 Conor,Bradley,14,4.9,0.0,0,2,0.0,0.0,0.0,0,Liverpool,Conor Bradley
 Wellity,Lucky,14,3.9,0.1,0,2,0.0,0.0,0.0,0,Liverpool,Wellity Lucky
-Jeremy,Jacquet,14,5.1,5.6,54,2,59.0,99.7,273.2,0,Liverpool,Jeremy Jacquet
+Jeremy,Jacquet,14,5.2,7.2,54,2,59.0,99.7,273.2,0,Liverpool,Jeremy Jacquet
 Giovanni,Leoni,14,3.9,0.0,0,2,0.0,0.0,0.0,0,Liverpool,Giovanni Leoni
 Kostas,Tsimikas,14,4.8,0.1,4,2,9.0,4.0,17.4,0,Liverpool,Kostas Tsimikas
 Calvin,Ramsay,14,4.0,0.1,0,2,0.0,0.0,0.0,0,Liverpool,Calvin Ramsay
-Florian,Wirtz,14,7.6,20.9,67,3,280.0,515.7,282.2,0,Liverpool,Florian Wirtz
-Cody,Gakpo,14,7.1,5.5,40,3,152.0,200.4,148.2,0,Liverpool,Cody Gakpo
-Dominik,Szoboszlai,14,6.8,15.6,48,3,113.0,410.7,256.8,0,Liverpool,Dominik Szoboszlai
-Rio,Ngumoha,14,5.7,0.8,23,3,131.0,90.5,80.6,0,Liverpool,Rio Ngumoha
+Florian,Wirtz,14,7.7,25.4,67,3,280.0,515.7,282.2,0,Liverpool,Florian Wirtz
+Cody,Gakpo,14,7.1,5.2,40,3,152.0,200.4,148.2,0,Liverpool,Cody Gakpo
+Dominik,Szoboszlai,14,6.8,16.9,48,3,113.0,410.7,256.8,0,Liverpool,Dominik Szoboszlai
+Rio,Ngumoha,14,5.7,0.9,23,3,131.0,90.5,80.6,0,Liverpool,Rio Ngumoha
 Federico,Chiesa,14,5.3,0.0,1,3,0.0,0.0,0.0,0,Liverpool,Federico Chiesa
 Ryan,Gravenberch,14,5.8,0.8,11,3,24.0,68.8,79.8,0,Liverpool,Ryan Gravenberch
 Alexis,Mac Allister,14,5.4,1.3,32,3,126.0,175.1,188.2,0,Liverpool,Alexis Mac Allister
@@ -462,31 +462,31 @@ Trey,Nyoni,14,4.8,0.1,9,3,21.0,46.8,58.4,0,Liverpool,Trey Nyoni
 Stefan,Bajčetić Maquieira,14,5.0,0.0,0,3,0.0,0.0,0.0,0,Liverpool,Stefan Bajčetić Maquieira
 Victor,Munoz,14,6.4,0.6,34,3,172.0,90.3,147.2,0,Liverpool,Victor Munoz
 James,McConnell,14,4.3,0.2,0,3,0.0,0.0,0.0,0,Liverpool,James McConnell
-Alexander,Isak,14,9.4,29.8,68,4,457.0,132.7,275.2,0,Liverpool,Alexander Isak
+Alexander,Isak,14,9.5,30.6,68,4,457.0,132.7,275.2,0,Liverpool,Alexander Isak
 Hugo,Ekitiké,14,7.4,0.1,0,4,0.0,0.0,0.0,0,Liverpool,Hugo Ekitiké
 Lewis,Koumas,14,5.0,0.1,11,3,52.0,14.5,12.4,0,Liverpool,Lewis Koumas
 Jayden,Danns,14,4.5,0.2,0,4,0.0,0.0,0.0,0,Liverpool,Jayden Danns
 Harvey,Elliott,14,5.4,0.0,0,3,0.0,0.0,0.0,0,Liverpool,Harvey Elliott
-Ronald,Araujo,14,5.5,5.4,51,2,85.0,45.1,153.2,0,Liverpool,Ronald Araujo
-Bradley,Barcola,14,8.1,4.4,32,3,164.0,163.4,113.0,0,Liverpool,Bradley Barcola
+Ronald,Araujo,14,5.5,5.5,51,2,85.0,45.1,153.2,0,Liverpool,Ronald Araujo
+Bradley,Barcola,14,8.1,4.3,32,3,164.0,163.4,113.0,0,Liverpool,Bradley Barcola
 Enzo,Fernández,15,6.8,3.2,30,3,129.0,234.4,141.4,0,Man City,Enzo Fernández
-Iliman,Ndiaye,15,5.7,4.7,40,3,247.0,250.7,168.6,0,Man City,Iliman Ndiaye
-Gianluigi,Donnarumma,15,5.4,6.7,36,1,0.0,0.0,242.0,32,Man City,Gianluigi Donnarumma
+Iliman,Ndiaye,15,5.7,4.6,40,3,247.0,250.7,168.6,0,Man City,Iliman Ndiaye
+Gianluigi,Donnarumma,15,5.4,6.6,36,1,0.0,0.0,242.0,32,Man City,Gianluigi Donnarumma
 Marcus,Bettinelli,15,4.4,0.0,0,1,0.0,0.0,0.0,0,Man City,Marcus Bettinelli
-Nico,O'Reilly,15,6.2,7.8,18,2,94.0,93.8,45.2,0,Man City,Nico O'Reilly
-Marc,Guéhi,15,5.9,11.9,41,2,43.0,132.8,230.4,0,Man City,Marc Guéhi
+Nico,O'Reilly,15,6.2,7.7,18,2,94.0,93.8,45.2,0,Man City,Nico O'Reilly
+Marc,Guéhi,15,5.9,11.8,41,2,43.0,132.8,230.4,0,Man City,Marc Guéhi
 Matheus,Nunes,15,5.9,0.9,23,2,31.0,75.8,131.0,0,Man City,Matheus Nunes
-Rúben,dos Santos Gato Alves Dias,15,5.5,1.9,30,2,86.0,75.3,202.4,0,Man City,Rúben dos Santos Gato Alves Dias
-Joško,Gvardiol,15,5.5,18.0,49,2,126.0,144.4,234.2,0,Man City,Joško Gvardiol
+Rúben,dos Santos Gato Alves Dias,15,5.5,1.8,30,2,86.0,75.3,202.4,0,Man City,Rúben dos Santos Gato Alves Dias
+Joško,Gvardiol,15,5.5,17.9,49,2,126.0,144.4,234.2,0,Man City,Joško Gvardiol
 Rayan,Aït-Nouri,15,5.1,0.3,0,2,0.0,0.0,0.0,0,Man City,Rayan Aït-Nouri
 Abdukodir,Khusanov,15,5.3,1.2,23,2,36.0,62.9,175.2,0,Man City,Abdukodir Khusanov
 Max,Alleyne,15,5.0,0.0,0,2,0.0,0.0,0.0,0,Man City,Max Alleyne
 Rico,Lewis,15,4.3,0.2,2,2,45.0,12.1,8.4,0,Man City,Rico Lewis
 Vitor,de Oliveira Nunes dos Reis,15,4.4,0.0,1,2,0.0,0.9,1.2,0,Man City,Vitor de Oliveira Nunes dos Reis
-Antoine,Semenyo,15,8.1,5.1,37,3,139.0,166.0,158.0,0,Man City,Antoine Semenyo
-Phil,Foden,15,6.8,1.8,24,3,97.0,264.7,127.4,0,Man City,Phil Foden
-Rayan,Cherki,15,7.7,27.8,55,3,224.0,333.3,271.6,0,Man City,Rayan Cherki
-Jérémy,Doku,15,7.5,3.5,29,3,223.0,238.7,141.2,0,Man City,Jérémy Doku
+Antoine,Semenyo,15,8.1,5.0,37,3,139.0,166.0,158.0,0,Man City,Antoine Semenyo
+Phil,Foden,15,6.8,1.7,24,3,97.0,264.7,127.4,0,Man City,Phil Foden
+Rayan,Cherki,15,7.7,25.9,55,3,224.0,333.3,271.6,0,Man City,Rayan Cherki
+Jérémy,Doku,15,7.5,3.4,29,3,223.0,238.7,141.2,0,Man City,Jérémy Doku
 Rodrigo 'Rodri',Hernandez Cascante,15,6.5,0.0,0,3,0.0,0.0,0.0,0,Man City,Rodrigo 'Rodri' Hernandez Cascante
 Tijjani,Reijnders,15,6.0,0.0,0,3,0.0,0.0,0.0,0,Man City,Tijjani Reijnders
 Mateo,Kovačić,15,5.3,0.1,8,3,4.0,55.4,35.0,0,Man City,Mateo Kovačić
@@ -494,7 +494,7 @@ Claudio,Echeverri,15,4.9,0.0,0,3,0.0,0.0,0.0,0,Man City,Claudio Echeverri
 Kalvin,Phillips,15,5.0,0.0,0,3,0.0,0.0,0.0,0,Man City,Kalvin Phillips
 Divine,Mukasa,15,4.5,0.1,0,3,0.0,0.0,0.0,0,Man City,Divine Mukasa
 Jeremy,Monga,15,4.9,0.0,0,3,0.0,0.0,0.0,0,Man City,Jeremy Monga
-Erling,Haaland,15,15.7,75.6,81,4,573.0,81.9,393.0,0,Man City,Erling Haaland
+Erling,Haaland,15,15.7,76.0,81,4,573.0,81.9,393.0,0,Man City,Erling Haaland
 Elliot,Anderson,15,6.2,3.6,41,3,92.0,256.1,232.0,0,Man City,Elliot Anderson
 Gerónimo,Rulli,15,4.9,0.0,0,1,0.0,0.0,0.0,0,Man City,Gerónimo Rulli
 Ayyoub,Bouaddi,15,5.5,0.2,13,3,11.0,52.9,65.2,0,Man City,Ayyoub Bouaddi
@@ -506,13 +506,13 @@ Youri,Tielemans,16,5.6,1.1,37,3,84.0,242.5,207.6,0,Man Utd,Youri Tielemans
 Carlos,Baleba,16,4.9,0.1,8,3,9.0,28.2,18.6,0,Man Utd,Carlos Baleba
 Andrey,Nascimento dos Santos,16,4.6,0.4,11,3,24.0,46.3,71.6,0,Man Utd,Andrey Nascimento dos Santos
 Karl,Darlow,16,4.4,0.0,0,1,0.0,0.0,0.0,0,Man Utd,Karl Darlow
-Senne,Lammens,16,4.7,6.6,23,1,0.0,10.0,302.2,40,Man Utd,Senne Lammens
+Senne,Lammens,16,4.7,6.5,23,1,0.0,10.0,302.2,40,Man Utd,Senne Lammens
 Altay,Bayındır,16,4.5,0.0,0,1,0.0,0.0,0.0,0,Man Utd,Altay Bayındır
 Tom,Heaton,16,4.0,0.1,0,1,0.0,0.0,0.0,0,Man Utd,Tom Heaton
 Patrick,Dorgu,16,5.7,0.3,25,3,145.0,76.4,124.2,0,Man Utd,Patrick Dorgu
 Matthijs,de Ligt,16,4.9,0.1,2,2,4.0,0.0,23.4,0,Man Utd,Matthijs de Ligt
 Diogo,Dalot Teixeira,16,4.7,1.1,16,2,76.0,235.7,171.4,0,Man Utd,Diogo Dalot Teixeira
-Harry,Maguire,16,4.5,4.3,18,2,111.0,66.8,200.8,0,Man Utd,Harry Maguire
+Harry,Maguire,16,4.5,4.2,18,2,111.0,66.8,200.8,0,Man Utd,Harry Maguire
 Lisandro,Martínez,16,4.8,0.9,8,2,44.0,51.5,129.4,0,Man Utd,Lisandro Martínez
 Leny,Yoro,16,4.8,0.4,8,2,11.0,68.5,113.0,0,Man Utd,Leny Yoro
 Ayden,Heaven,16,4.2,0.2,2,2,11.0,4.0,38.6,0,Man Utd,Ayden Heaven
@@ -520,9 +520,9 @@ Noussair,Mazraoui,16,4.3,0.4,9,2,22.0,66.8,81.8,0,Man Utd,Noussair Mazraoui
 Luke,Shaw,16,4.2,2.9,12,2,21.0,100.7,118.4,0,Man Utd,Luke Shaw
 Harry,Amass,16,3.9,0.2,0,2,0.0,0.0,0.0,0,Man Utd,Harry Amass
 Tyler,Fredricson,16,4.0,0.0,0,2,0.0,0.0,0.0,0,Man Utd,Tyler Fredricson
-Bruno,Borges Fernandes,16,11.6,19.6,51,3,225.0,507.6,309.8,0,Man Utd,Bruno Borges Fernandes
-Bryan,Mbeumo,16,7.7,15.4,48,3,319.0,303.2,234.2,0,Man Utd,Bryan Mbeumo
-Matheus,Santos Carneiro da Cunha,16,7.8,5.3,47,3,204.0,222.1,151.6,0,Man Utd,Matheus Santos Carneiro da Cunha
+Bruno,Borges Fernandes,16,11.6,19.2,51,3,225.0,507.6,309.8,0,Man Utd,Bruno Borges Fernandes
+Bryan,Mbeumo,16,7.7,14.0,48,3,319.0,303.2,234.2,0,Man Utd,Bryan Mbeumo
+Matheus,Santos Carneiro da Cunha,16,7.8,5.1,47,3,204.0,222.1,151.6,0,Man Utd,Matheus Santos Carneiro da Cunha
 Marcus,Rashford,16,6.8,0.9,11,3,157.0,164.2,53.6,0,Man Utd,Marcus Rashford
 Mason,Mount,16,5.4,0.0,8,3,44.0,68.4,29.2,0,Man Utd,Mason Mount
 Amad,Diallo,16,5.7,0.3,10,3,118.0,68.9,48.4,0,Man Utd,Amad Diallo
@@ -544,10 +544,10 @@ Malick,Thiaw,17,4.9,1.4,33,2,41.0,40.8,246.0,0,Newcastle,Malick Thiaw
 Fabian,Schär,17,4.9,0.2,12,2,18.0,23.3,72.6,0,Newcastle,Fabian Schär
 Sven,Botman,17,5.0,0.6,27,2,58.0,8.1,228.0,0,Newcastle,Sven Botman
 Dan,Burn,17,4.8,0.7,21,2,31.0,15.6,90.8,0,Newcastle,Dan Burn
-Lewis,Hall,17,5.1,15.1,57,2,76.0,212.2,316.0,0,Newcastle,Lewis Hall
+Lewis,Hall,17,5.1,15.8,57,2,76.0,212.2,316.0,0,Newcastle,Lewis Hall
 Tino,Livramento,17,4.8,0.1,12,2,8.0,4.8,19.4,0,Newcastle,Tino Livramento
 Alex,Murphy,17,4.0,0.0,0,2,0.0,0.0,0.0,0,Newcastle,Alex Murphy
-Harvey,Barnes,17,6.0,6.6,60,3,288.0,214.6,246.6,0,Newcastle,Harvey Barnes
+Harvey,Barnes,17,6.1,8.9,60,3,288.0,214.6,246.6,0,Newcastle,Harvey Barnes
 Anthony,Elanga,17,6.0,2.2,25,3,101.0,77.8,99.6,0,Newcastle,Anthony Elanga
 Jacob,Ramsey,17,4.8,0.1,11,3,32.0,33.5,65.0,0,Newcastle,Jacob Ramsey
 Jacob,Murphy,17,5.9,0.1,23,3,37.0,175.9,111.4,0,Newcastle,Jacob Murphy
@@ -557,12 +557,12 @@ Joe,Willock,17,5.0,0.4,41,3,158.0,123.9,130.6,0,Newcastle,Joe Willock
 Bazoumana,Touré,17,5.7,0.1,11,3,44.0,36.2,51.8,0,Newcastle,Bazoumana Touré
 Sean,Steur,17,4.7,0.1,14,3,6.0,83.5,49.8,0,Newcastle,Sean Steur
 Nick,Woltemade,17,5.9,0.4,4,4,11.0,10.5,18.2,0,Newcastle,Nick Woltemade
-Yoane,Wissa,17,5.8,6.9,23,4,192.0,82.2,87.0,0,Newcastle,Yoane Wissa
-William,Osula,17,5.8,0.4,25,4,69.0,91.4,90.2,0,Newcastle,William Osula
+Yoane,Wissa,17,5.8,6.7,23,4,192.0,82.2,87.0,0,Newcastle,Yoane Wissa
+William,Osula,17,5.8,0.5,25,4,69.0,91.4,90.2,0,Newcastle,William Osula
 Sean,Neave,17,4.5,0.3,0,4,0.0,0.0,0.0,0,Newcastle,Sean Neave
 Aladji,Bamba,17,4.7,0.1,4,3,0.0,0.4,11.6,0,Newcastle,Aladji Bamba
 Lukás,Hornícek,17,5.0,1.2,42,1,4.0,10.0,346.8,46,Newcastle,Lukás Hornícek
-Amar,Dedic,17,4.4,1.0,30,2,33.0,101.4,134.6,0,Newcastle,Amar Dedic
+Amar,Dedic,17,4.4,0.9,30,2,33.0,101.4,134.6,0,Newcastle,Amar Dedic
 Leo,Shahar,17,4.0,0.1,0,2,0.0,0.0,0.0,0,Newcastle,Leo Shahar
 Matias,Fernandez-Pardo,17,5.8,0.1,8,4,43.0,42.6,18.0,0,Newcastle,Matias Fernandez-Pardo
 Mason,Miley,17,4.5,0.1,0,3,0.0,0.0,0.0,0,Newcastle,Mason Miley
@@ -585,7 +585,7 @@ Omar,Richards,18,3.9,0.2,0,2,0.0,0.0,0.0,0,Nott'm Forest,Omar Richards
 Zach,Abbott,18,4.0,0.1,0,2,0.0,0.0,0.0,0,Nott'm Forest,Zach Abbott
 Luca,Netz,18,4.4,0.0,5,2,2.0,19.1,7.8,0,Nott'm Forest,Luca Netz
 Tyler,Bindon,18,4.0,0.1,0,2,0.0,0.0,0.0,0,Nott'm Forest,Tyler Bindon
-Morgan,Gibbs-White,18,7.8,10.1,54,3,170.0,420.3,269.8,0,Nott'm Forest,Morgan Gibbs-White
+Morgan,Gibbs-White,18,7.8,11.5,54,3,170.0,420.3,269.8,0,Nott'm Forest,Morgan Gibbs-White
 Callum,Hudson-Odoi,18,5.7,0.1,4,3,4.0,14.0,4.0,0,Nott'm Forest,Callum Hudson-Odoi
 Dan,Ndoye,18,5.5,0.4,31,3,196.0,104.1,86.4,0,Nott'm Forest,Dan Ndoye
 Omari,Hutchinson,18,5.4,0.1,0,3,0.0,0.0,0.0,0,Nott'm Forest,Omari Hutchinson
@@ -600,19 +600,19 @@ Arnaud,Kalimuendo,18,5.4,0.0,4,4,7.0,0.7,4.0,0,Nott'm Forest,Arnaud Kalimuendo
 Xaver,Schlager,18,4.9,0.1,37,3,62.0,127.7,171.6,0,Nott'm Forest,Xaver Schlager
 Ousmane,Diomande,18,5.3,0.5,10,2,30.0,3.3,66.4,0,Nott'm Forest,Ousmane Diomande
 Steven,Benda,18,4.5,0.1,0,1,0.0,0.0,0.0,0,Nott'm Forest,Steven Benda
-Jan Paul,van Hecke,19,5.3,23.0,70,2,189.0,185.8,385.2,0,Spurs,Jan Paul van Hecke
+Jan Paul,van Hecke,19,5.3,24.8,70,2,189.0,185.8,385.2,0,Spurs,Jan Paul van Hecke
 Tosin,Adarabioyo,19,4.3,0.1,3,2,0.0,2.6,24.4,0,Spurs,Tosin Adarabioyo
-Omar,Marmoush,19,7.0,2.1,27,4,176.0,118.5,74.8,0,Spurs,Omar Marmoush
+Omar,Marmoush,19,7.0,2.0,27,4,176.0,118.5,74.8,0,Spurs,Omar Marmoush
 Sávio,Moreira de Oliveira,19,6.4,0.3,11,3,128.0,158.5,62.4,0,Spurs,Sávio Moreira de Oliveira
-Sandro,Tonali,19,5.3,1.8,37,3,94.0,239.3,154.4,0,Spurs,Sandro Tonali
+Sandro,Tonali,19,5.3,1.7,37,3,94.0,239.3,154.4,0,Spurs,Sandro Tonali
 Guglielmo,Vicario,19,4.5,0.1,0,1,0.0,0.0,0.0,0,Spurs,Guglielmo Vicario
 Brandon,Austin,19,4.0,0.9,0,1,0.0,0.0,0.0,0,Spurs,Brandon Austin
-Antonín,Kinský,19,4.5,17.4,53,1,0.0,20.0,234.6,26,Spurs,Antonín Kinský
-Martin,Dubravka,19,3.9,13.7,0,1,0.0,0.0,0.0,0,Spurs,Martin Dubravka
-Marcos,Senesi Barón,19,5.7,2.9,13,2,2.0,37.6,90.2,0,Spurs,Marcos Senesi Barón
-Pedro,Porro Sauceda,19,5.3,5.5,27,2,52.0,124.1,71.6,0,Spurs,Pedro Porro Sauceda
+Antonín,Kinský,19,4.5,17.7,53,1,0.0,20.0,234.6,26,Spurs,Antonín Kinský
+Martin,Dubravka,19,3.9,13.5,0,1,0.0,0.0,0.0,0,Spurs,Martin Dubravka
+Marcos,Senesi Barón,19,5.7,2.8,13,2,2.0,37.6,90.2,0,Spurs,Marcos Senesi Barón
+Pedro,Porro Sauceda,19,5.3,5.4,27,2,52.0,124.1,71.6,0,Spurs,Pedro Porro Sauceda
 Cristian,Romero,19,5.0,0.1,0,2,0.0,0.0,0.0,0,Spurs,Cristian Romero
-Andrew,Robertson,19,4.3,2.9,50,2,101.0,263.9,186.6,0,Spurs,Andrew Robertson
+Andrew,Robertson,19,4.3,3.1,50,2,101.0,263.9,186.6,0,Spurs,Andrew Robertson
 Micky,van de Ven,19,5.0,3.9,36,2,23.0,76.1,170.8,0,Spurs,Micky van de Ven
 Djed,Spence,19,4.5,0.2,0,2,0.0,0.0,0.0,0,Spurs,Djed Spence
 Destiny,Udogie,19,4.4,0.3,17,2,10.0,32.8,37.4,0,Spurs,Destiny Udogie
@@ -621,16 +621,16 @@ Ben,Davies,19,3.9,0.9,8,2,7.0,1.7,36.6,0,Spurs,Ben Davies
 Jun'ai,Byfield,19,4.0,0.1,0,2,0.0,0.0,0.0,0,Spurs,Jun'ai Byfield
 James,Rowswell,19,4.0,0.1,0,2,0.0,0.0,0.0,0,Spurs,James Rowswell
 João Victor,de Souza Menezes,19,4.0,0.1,0,2,0.0,0.0,0.0,0,Spurs,João Victor de Souza Menezes
-Mohammed,Kudus,19,6.6,2.2,33,3,141.0,213.8,115.0,0,Spurs,Mohammed Kudus
+Mohammed,Kudus,19,6.6,2.0,33,3,141.0,213.8,115.0,0,Spurs,Mohammed Kudus
 Xavi,Simons,19,5.9,0.0,0,3,0.0,0.0,0.0,0,Spurs,Xavi Simons
 Mathys,Tel,19,5.6,0.2,24,3,139.0,149.2,81.0,0,Spurs,Mathys Tel
-James,Maddison,19,6.2,0.9,32,3,119.0,76.2,157.2,0,Spurs,James Maddison
+James,Maddison,19,6.2,1.4,32,3,119.0,76.2,157.2,0,Spurs,James Maddison
 Rodrigo,Bentancur,19,5.4,0.1,16,3,62.0,61.0,111.2,0,Spurs,Rodrigo Bentancur
 Wilson,Odobert,19,5.5,0.0,0,3,0.0,0.0,0.0,0,Spurs,Wilson Odobert
 Pape Matar,Sarr,19,4.9,0.0,0,3,0.0,0.0,0.0,0,Spurs,Pape Matar Sarr
 Conor,Gallagher,19,5.3,0.2,19,3,136.0,70.4,93.0,0,Spurs,Conor Gallagher
 Lucas,Bergvall,19,5.3,0.1,7,3,12.0,24.5,20.6,0,Spurs,Lucas Bergvall
-Dejan,Kulusevski,19,6.5,0.1,5,3,32.0,7.7,15.8,0,Spurs,Dejan Kulusevski
+Dejan,Kulusevski,19,6.5,0.0,5,3,32.0,7.7,15.8,0,Spurs,Dejan Kulusevski
 Archie,Gray,19,4.9,0.2,30,3,97.0,96.8,126.8,0,Spurs,Archie Gray
 Mikey,Moore,19,5.0,0.0,3,3,56.0,6.3,14.2,0,Spurs,Mikey Moore
 Callum,Olusesi,19,4.4,0.7,0,3,0.0,0.0,0.0,0,Spurs,Callum Olusesi
@@ -647,7 +647,7 @@ Anthony,Patterson,20,4.0,0.1,0,1,0.0,0.0,0.0,0,Sunderland,Anthony Patterson
 Melker,Ellborg,20,4.4,0.1,0,1,0.0,0.0,0.0,0,Sunderland,Melker Ellborg
 Daniel,Ballard,20,4.7,0.8,14,2,35.0,23.8,104.2,0,Sunderland,Daniel Ballard
 Nordi,Mukiele,20,5.3,1.4,38,2,87.0,84.8,248.0,0,Sunderland,Nordi Mukiele
-Trai,Hume,20,4.1,1.6,32,2,54.0,82.5,106.8,0,Sunderland,Trai Hume
+Trai,Hume,20,4.1,1.5,32,2,54.0,82.5,106.8,0,Sunderland,Trai Hume
 Omar,Alderete,20,4.8,0.2,1,2,5.0,2.0,38.2,0,Sunderland,Omar Alderete
 Reinildo,Mandava,20,4.4,0.2,29,2,31.0,85.5,156.2,0,Sunderland,Reinildo Mandava
 Jenson,Seelt,20,4.5,0.0,0,2,0.0,0.0,0.0,0,Sunderland,Jenson Seelt
@@ -655,7 +655,7 @@ Leo Fuhr,Hjelde,20,4.0,0.0,0,2,0.0,0.0,0.0,0,Sunderland,Leo Fuhr Hjelde
 Luke,O'Nien,20,3.9,2.5,29,2,42.0,49.2,103.0,0,Sunderland,Luke O'Nien
 Arthur,Masuaku,20,4.0,0.1,0,2,0.0,0.0,0.0,0,Sunderland,Arthur Masuaku
 Thomas,Meunier,20,4.4,0.2,24,2,56.0,57.5,98.0,0,Sunderland,Thomas Meunier
-Enzo,Le Fée,20,5.7,2.9,50,3,148.0,296.7,209.4,0,Sunderland,Enzo Le Fée
+Enzo,Le Fée,20,5.7,2.5,50,3,148.0,296.7,209.4,0,Sunderland,Enzo Le Fée
 Habib,Diarra,20,5.3,0.0,7,3,4.0,12.9,15.6,0,Sunderland,Habib Diarra
 Granit,Xhaka,20,5.3,1.9,33,3,16.0,307.5,166.0,0,Sunderland,Granit Xhaka
 Noah,Sadiki,20,4.8,0.2,30,3,97.0,159.8,113.2,0,Sunderland,Noah Sadiki
@@ -665,7 +665,7 @@ Chris,Rigg,20,4.8,0.0,9,3,22.0,38.8,29.0,0,Sunderland,Chris Rigg
 Chemsdine,Talbi,20,5.2,0.1,11,3,33.0,37.7,7.2,0,Sunderland,Chemsdine Talbi
 Djiamgone Jocelin Ta,Bi,20,4.9,0.0,2,3,2.0,1.6,1.6,0,Sunderland,Djiamgone Jocelin Ta Bi
 Nilson,Angulo,20,4.9,0.1,23,3,83.0,65.2,97.6,0,Sunderland,Nilson Angulo
-Brian,Brobbey,20,5.6,3.6,32,4,201.0,85.0,118.2,0,Sunderland,Brian Brobbey
+Brian,Brobbey,20,5.6,3.5,32,4,201.0,85.0,118.2,0,Sunderland,Brian Brobbey
 Wilson,Isidor,20,5.3,0.7,23,4,88.0,23.7,37.6,0,Sunderland,Wilson Isidor
 Dayann,Méthalie,20,4.5,0.0,0,2,2.0,3.0,14.2,0,Sunderland,Dayann Méthalie
 Jules,Ahoka,20,4.4,0.2,12,3,25.0,9.3,35.0,0,Sunderland,Jules Ahoka
